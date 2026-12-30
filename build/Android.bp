@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: Afnaan Shifau
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Qualcomm fills this with headers from its own kernel tree. Ours is prebuilt
+// and Android's own copies cover what is used, so it stays empty.
+cc_library_headers {
+    name: "qti_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+}
