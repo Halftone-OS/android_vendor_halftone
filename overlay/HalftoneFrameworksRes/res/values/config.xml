@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Afnaan Shifau
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Gesture navigation by default -->
+    <integer name="config_navBarInteractionMode">2</integer>
+</resources>
