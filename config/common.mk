@@ -7,6 +7,9 @@
 
 include vendor/halftone/config/version.mk
 
+# Google apps and Pixel look
+$(call inherit-product, vendor/halftone/config/pixel.mk)
+
 # Overlays
 PRODUCT_PACKAGES += \
     HalftoneFrameworksRes
