@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: Halftone OS
+# SPDX-License-Identifier: Apache-2.0
+
+# Found by every build that has vendor/halftone, so this holds for all devices.
+description: "Halftone OS"
+default_containers: "product"
+default_containers: "system"
+default_containers: "system_ext"
+default_containers: "vendor"

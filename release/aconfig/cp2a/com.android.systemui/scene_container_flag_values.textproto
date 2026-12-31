@@ -1,0 +1,9 @@
+# SPDX-FileCopyrightText: Halftone OS
+# SPDX-License-Identifier: Apache-2.0
+
+flag_value {
+  package: "com.android.systemui"
+  name: "scene_container"
+  state: ENABLED
+  permission: READ_ONLY
+}
