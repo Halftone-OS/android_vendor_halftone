@@ -20,7 +20,9 @@ PRODUCT_PACKAGES += \
     HalftoneFontOnePlusSans
 
 # Google apps and Pixel look
+ifneq ($(HALFTONE_WITH_PIXEL),false)
 $(call inherit-product, vendor/halftone/config/pixel.mk)
+endif
 
 # Overlays
 PRODUCT_PACKAGES += \
