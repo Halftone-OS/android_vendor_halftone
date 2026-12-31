@@ -12,4 +12,14 @@ $(call inherit-product, vendor/pixel/launcher/products/launcher.mk)
 $(call inherit-product, vendor/pixel/themepicker/products/themepicker.mk)
 $(call inherit-product, vendor/pixel/clocks/products/clocks.mk)
 $(call inherit-product, vendor/pixel/gsans/products/gsans.mk)
-$(call inherit-product, vendor/pixel/sounds/products/sounds.mk)
+$(call inherit-product, vendor/pixel/sounds/common/common-vendor.mk)
+
+# Pixel sounds, unless the device sets its own
+PRODUCT_PACKAGES += \
+    FrameworkPixelSounds \
+    SettingsPixelSounds
+
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.config.ringtone?=Your_new_adventure.ogg \
+    ro.config.notification_sound?=Eureka.ogg \
+    ro.config.alarm_alert?=Fresh_start.ogg
