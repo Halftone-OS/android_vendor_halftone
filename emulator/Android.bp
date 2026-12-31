@@ -1,0 +1,8 @@
+// SPDX-FileCopyrightText: Halftone OS
+// SPDX-License-Identifier: Apache-2.0
+
+vintf_compatibility_matrix {
+    name: "halftone_emulator_compatibility_matrix.xml",
+    srcs: ["compatibility_matrix.xml"],
+    system_ext_specific: true,
+}
