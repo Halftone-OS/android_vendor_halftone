@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The icons of the first page are black and white -->
+    <color name="homepage_blue_variant_bg">#E4E4E4</color>
+    <color name="homepage_blue_variant_fg">#1B1B1B</color>
+    <color name="homepage_blue_bg">#E4E4E4</color>
+    <color name="homepage_blue_fg">#1B1B1B</color>
+    <color name="homepage_pink_bg">#E4E4E4</color>
+    <color name="homepage_pink_fg">#1B1B1B</color>
+    <color name="homepage_orange_bg">#E4E4E4</color>
+    <color name="homepage_orange_fg">#1B1B1B</color>
+    <color name="homepage_yellow_bg">#E4E4E4</color>
+    <color name="homepage_yellow_fg">#1B1B1B</color>
+    <color name="homepage_green_bg">#E4E4E4</color>
+    <color name="homepage_green_fg">#1B1B1B</color>
+    <color name="homepage_grey_bg">#E4E4E4</color>
+    <color name="homepage_grey_fg">#1B1B1B</color>
+    <color name="homepage_cyan_bg">#E4E4E4</color>
+    <color name="homepage_cyan_fg">#1B1B1B</color>
+    <color name="homepage_red_bg">#E4E4E4</color>
+    <color name="homepage_red_fg">#1B1B1B</color>
+    <color name="homepage_purple_bg">#E4E4E4</color>
+    <color name="homepage_purple_fg">#1B1B1B</color>
+</resources>

@@ -36,6 +36,7 @@ endif
 # Overlays
 PRODUCT_PACKAGES += \
     HalftoneFrameworksRes \
+    HalftoneSettingsRes \
     HalftoneSystemUIRes
 
 # Boot animation, drawn for each screen width by bootanimation/generate.py
