@@ -24,7 +24,8 @@ $(call inherit-product, vendor/halftone/config/pixel.mk)
 
 # Overlays
 PRODUCT_PACKAGES += \
-    HalftoneFrameworksRes
+    HalftoneFrameworksRes \
+    HalftoneSystemUIRes
 
 # Boot animation, drawn for each screen width by bootanimation/generate.py
 HALFTONE_BOOTANIMATION := vendor/halftone/bootanimation/bootanimation-$(TARGET_SCREEN_WIDTH).zip
