@@ -7,6 +7,18 @@
 
 include vendor/halftone/config/version.mk
 
+# Fonts to choose from. Has to come before vendor/pixel, whose fonts_customization.xml it replaces.
+PRODUCT_COPY_FILES += \
+    vendor/halftone/fonts/fonts_customization.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/fonts_customization.xml \
+    $(foreach font,$(notdir $(wildcard vendor/halftone/fonts/files/*.ttf)),\
+        vendor/halftone/fonts/files/$(font):$(TARGET_COPY_OUT_PRODUCT)/fonts/$(font))
+PRODUCT_PACKAGES += \
+    HalftoneDisplayFonts \
+    HalftoneFontGeist \
+    HalftoneFontGoogleSansFlex \
+    HalftoneFontInterTight \
+    HalftoneFontOnePlusSans
+
 # Google apps and Pixel look
 $(call inherit-product, vendor/halftone/config/pixel.mk)
 
