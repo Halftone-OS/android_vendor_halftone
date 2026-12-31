@@ -1,0 +1,2 @@
+# Audio haptics are streamed to the RichTap service through a pipe
+allow hal_vibrator_server system_server:fifo_file { read getattr };
