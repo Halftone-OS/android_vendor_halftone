@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: Halftone OS -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="title">Display &amp; fonts</string>
+    <string name="summary">Font for the whole system</string>
+    <string name="section_fonts">Font</string>
+    <string name="section_display">Display</string>
+    <string name="font_default">Default</string>
+    <string name="sample">Body text looks like this, 0123456789</string>
+    <string name="text_size">Display size and text</string>
+    <string name="dark_theme">Dark theme</string>
+    <string name="note">Apps that bring their own font keep it.</string>
+</resources>

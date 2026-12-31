@@ -1,0 +1,16 @@
+// SPDX-FileCopyrightText: Halftone OS
+// SPDX-License-Identifier: Apache-2.0
+
+android_app {
+    name: "HalftoneDisplayFonts",
+    srcs: ["src/**/*.kt"],
+    platform_apis: true,
+    certificate: "platform",
+    system_ext_specific: true,
+    static_libs: [
+        "SettingsLibCollapsingToolbarBaseActivity",
+        "SettingsLibSelectorWithWidgetPreference",
+        "SettingsLibSettingsTheme",
+        "androidx.preference_preference",
+    ],
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: Halftone OS -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.halftone.fonts">
+
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+
+    <application android:label="@string/title" android:theme="@style/Theme.SettingsBase" android:supportsRtl="true">
+        <activity android:name=".DisplayFontsActivity" android:exported="true">
+            <!-- Shown by Settings in Display, under Appearance -->
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.category" android:value="com.android.settings.category.ia.display" />
+            <meta-data android:name="com.android.settings.group_key" android:value="category_key_appearance" />
+            <meta-data android:name="com.android.settings.title" android:resource="@string/title" />
+            <meta-data android:name="com.android.settings.summary" android:resource="@string/summary" />
+        </activity>
+    </application>
+</manifest>
