@@ -19,6 +19,15 @@ PRODUCT_PACKAGES += \
     HalftoneFontInterTight \
     HalftoneFontOnePlusSans
 
+# System UI, Settings and Phone of the Qualcomm source do not start without these
+PRODUCT_PACKAGES += \
+    extphonelib \
+    extphonelib.xml \
+    ims-ext-common \
+    ims_ext_common.xml \
+    qti-telephony-utils \
+    qti_telephony_utils.xml
+
 # Google apps and Pixel look
 ifneq ($(HALFTONE_WITH_PIXEL),false)
 $(call inherit-product, vendor/halftone/config/pixel.mk)
