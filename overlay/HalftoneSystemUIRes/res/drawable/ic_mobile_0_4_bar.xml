@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16.92dp"
+    android:height="13.00dp"
+    android:viewportWidth="13.200"
+    android:viewportHeight="10.140">
+    <group
+        android:translateX="-5.400"
+        android:translateY="-6.930">
+        <path
+            android:pathData="M6.25,13.47h0.25a0.85,0.85 0 0 1 0.85,0.85v1.90a0.85,0.85 0 0 1 -0.85,0.85h-0.25a0.85,0.85 0 0 1 -0.85,-0.85v-1.90a0.85,0.85 0 0 1 0.85,-0.85Z"
+            android:fillColor="@android:color/white"
+            android:fillAlpha="0.3" />
+        <path
+            android:pathData="M10.00,11.29h0.25a0.85,0.85 0 0 1 0.85,0.85v4.08a0.85,0.85 0 0 1 -0.85,0.85h-0.25a0.85,0.85 0 0 1 -0.85,-0.85v-4.08a0.85,0.85 0 0 1 0.85,-0.85Z"
+            android:fillColor="@android:color/white"
+            android:fillAlpha="0.3" />
+        <path
+            android:pathData="M13.75,9.11h0.25a0.85,0.85 0 0 1 0.85,0.85v6.26a0.85,0.85 0 0 1 -0.85,0.85h-0.25a0.85,0.85 0 0 1 -0.85,-0.85v-6.26a0.85,0.85 0 0 1 0.85,-0.85Z"
+            android:fillColor="@android:color/white"
+            android:fillAlpha="0.3" />
+        <path
+            android:pathData="M17.50,6.93h0.25a0.85,0.85 0 0 1 0.85,0.85v8.44a0.85,0.85 0 0 1 -0.85,0.85h-0.25a0.85,0.85 0 0 1 -0.85,-0.85v-8.44a0.85,0.85 0 0 1 0.85,-0.85Z"
+            android:fillColor="@android:color/white"
+            android:fillAlpha="0.3" />
+    </group>
+</vector>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24.00dp"
+    android:height="24.00dp"
+    android:viewportWidth="24.000"
+    android:viewportHeight="24.000"
+    android:tint="?android:attr/colorControlNormal">
+    <group
+        android:translateX="0.000"
+        android:translateY="0.000">
+        <path
+            android:pathData="M5.30,3.60h3.00a1.7,1.7 0 0 1 1.7,1.7v3.00a1.7,1.7 0 0 1 -1.7,1.7h-3.00a1.7,1.7 0 0 1 -1.7,-1.7v-3.00a1.7,1.7 0 0 1 1.7,-1.7Z"
+            android:strokeWidth="1.70"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeColor="@android:color/white" />
+        <path
+            android:pathData="M15.70,3.60h3.00a1.7,1.7 0 0 1 1.7,1.7v3.00a1.7,1.7 0 0 1 -1.7,1.7h-3.00a1.7,1.7 0 0 1 -1.7,-1.7v-3.00a1.7,1.7 0 0 1 1.7,-1.7Z"
+            android:strokeWidth="1.70"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeColor="@android:color/white" />
+        <path
+            android:pathData="M5.30,14.00h3.00a1.7,1.7 0 0 1 1.7,1.7v3.00a1.7,1.7 0 0 1 -1.7,1.7h-3.00a1.7,1.7 0 0 1 -1.7,-1.7v-3.00a1.7,1.7 0 0 1 1.7,-1.7Z"
+            android:strokeWidth="1.70"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeColor="@android:color/white" />
+        <path
+            android:pathData="M13.2,13.2h3v3h-3ZM18.2,13.2h3v3h-3ZM13.2,18.2h3v3h-3ZM18.2,18.2h3v3h-3Z"
+            android:fillColor="@android:color/white" />
+    </group>
+</vector>

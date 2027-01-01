@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22.31dp"
+    android:height="13.00dp"
+    android:viewportWidth="17.400"
+    android:viewportHeight="10.140">
+    <group
+        android:translateX="0.000"
+        android:translateY="-6.930">
+        <path
+            android:pathData="M4.63,7.71H1.19L0.86,11.74C1.59,10.97 2.25,10.88 2.82,10.88A2.05,2.71 0 1 1 0.78,14.92"
+            android:strokeWidth="1.55"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeColor="@android:color/white" />
+        <path
+            android:pathData="M11.47,9.85A2.05,2.15 0 0 0 7.38,9.85V14.15A2.05,2.15 0 0 0 11.47,14.15V12.34H9.75"
+            android:strokeWidth="1.55"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeColor="@android:color/white" />
+        <path
+            android:pathData="M13.85,8.98h3.00M15.35,7.48v3.00"
+            android:strokeWidth="1.10"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeColor="@android:color/white" />
+    </group>
+</vector>
