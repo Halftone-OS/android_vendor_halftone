@@ -6,4 +6,8 @@
 <resources>
     <!-- About phone shows the phone, not its owner -->
     <bool name="config_show_device_header_in_device_info">false</bool>
+
+    <!-- The profile picture on the first page opens "Manage your Google Account" -->
+    <bool name="config_show_avatar_in_homepage">true</bool>
+    <string name="config_account_intent_uri" translatable="false">intent:#Intent;action=com.google.android.gms.accountsettings.action.VIEW_SETTINGS;package=com.google.android.gms;end</string>
 </resources>

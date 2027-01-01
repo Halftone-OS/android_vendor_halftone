@@ -5,24 +5,24 @@
 -->
 <resources>
     <!-- The icons of the first page are black and white -->
-    <color name="homepage_blue_variant_bg">#303030</color>
+    <color name="homepage_blue_variant_bg">#00000000</color>
     <color name="homepage_blue_variant_fg">#FFFFFF</color>
-    <color name="homepage_blue_bg">#303030</color>
+    <color name="homepage_blue_bg">#00000000</color>
     <color name="homepage_blue_fg">#FFFFFF</color>
-    <color name="homepage_pink_bg">#303030</color>
+    <color name="homepage_pink_bg">#00000000</color>
     <color name="homepage_pink_fg">#FFFFFF</color>
-    <color name="homepage_orange_bg">#303030</color>
+    <color name="homepage_orange_bg">#00000000</color>
     <color name="homepage_orange_fg">#FFFFFF</color>
-    <color name="homepage_yellow_bg">#303030</color>
+    <color name="homepage_yellow_bg">#00000000</color>
     <color name="homepage_yellow_fg">#FFFFFF</color>
-    <color name="homepage_green_bg">#303030</color>
+    <color name="homepage_green_bg">#00000000</color>
     <color name="homepage_green_fg">#FFFFFF</color>
-    <color name="homepage_grey_bg">#303030</color>
+    <color name="homepage_grey_bg">#00000000</color>
     <color name="homepage_grey_fg">#FFFFFF</color>
-    <color name="homepage_cyan_bg">#303030</color>
+    <color name="homepage_cyan_bg">#00000000</color>
     <color name="homepage_cyan_fg">#FFFFFF</color>
-    <color name="homepage_red_bg">#303030</color>
+    <color name="homepage_red_bg">#00000000</color>
     <color name="homepage_red_fg">#FFFFFF</color>
-    <color name="homepage_purple_bg">#303030</color>
+    <color name="homepage_purple_bg">#00000000</color>
     <color name="homepage_purple_fg">#FFFFFF</color>
 </resources>

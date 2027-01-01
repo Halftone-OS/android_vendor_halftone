@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: Halftone OS -->
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Six small tiles fit next to each other, a pill is as wide as three -->
+    <integer name="quick_settings_infinite_grid_num_columns">6</integer>
+    <integer name="quick_settings_dual_shade_num_columns">6</integer>
+    <integer name="quick_settings_infinite_grid_tile_max_width">6</integer>
+    <integer name="quick_settings_infinite_grid_large_tile_span">3</integer>
+
+    <string name="quick_settings_tiles_default_split" translatable="false">
+        wifi,bt,cell,flashlight,rotation,airplane,dnd,battery,alarm,cast,screenrecord,wallet,controls
+    </string>
+    <string-array name="quick_settings_large_tiles_default_split" translatable="false">
+        <item>wifi</item>
+        <item>bt</item>
+    </string-array>
+    <string-array name="quick_settings_big_tiles_default" translatable="false">
+        <item>bt</item>
+    </string-array>
+</resources>
