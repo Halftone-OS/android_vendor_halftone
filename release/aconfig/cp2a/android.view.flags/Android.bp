@@ -1,0 +1,8 @@
+// SPDX-FileCopyrightText: Halftone OS
+// SPDX-License-Identifier: Apache-2.0
+
+aconfig_values {
+    name: "aconfig-values-halftone-cp2a-android.view.flags-all",
+    package: "android.view.flags",
+    srcs: ["*_flag_values.textproto"],
+}
