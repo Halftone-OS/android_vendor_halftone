@@ -8,7 +8,7 @@
     android:height="24.00dp"
     android:viewportWidth="24.000"
     android:viewportHeight="24.000"
-    android:tint="?android:attr/colorControlNormal">
+    android:tint="@color/homepage_grey_fg">
     <group
         android:translateX="0.000"
         android:translateY="0.000">

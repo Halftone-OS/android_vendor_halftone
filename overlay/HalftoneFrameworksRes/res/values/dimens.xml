@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Both ends of the status bar, as much as the privacy dot needs on its side -->
+    <dimen name="rounded_corner_content_padding">20dp</dimen>
+</resources>

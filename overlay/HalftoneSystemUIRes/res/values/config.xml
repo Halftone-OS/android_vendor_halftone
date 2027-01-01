@@ -18,4 +18,6 @@
     <string-array name="quick_settings_big_tiles_default" translatable="false">
         <item>bt</item>
     </string-array>
+    <!-- No arrows next to the network type -->
+    <bool name="config_showActivity">false</bool>
 </resources>

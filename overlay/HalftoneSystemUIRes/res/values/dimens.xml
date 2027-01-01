@@ -24,7 +24,4 @@
     <!-- Notification cards -->
     <dimen name="notification_corner_radius">16dp</dimen>
 
-    <!-- Volume: the ringer is a button of its own above the sliders -->
-    <dimen name="volume_dialog_components_spacing">12dp</dimen>
-    <dimen name="volume_dialog_background_top_margin">-12dp</dimen>
 </resources>
