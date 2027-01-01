@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- The screen of the Phone (3), so that the status bar looks like it does there -->
+<resources>
+    <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+    <string name="config_mainBuiltInDisplayCutout">M630.5,50.1c-19.5,0 -35.3,15.8 -35.3,35.3s15.8,35.3 35.3,35.3 35.3,-15.8 35.3,-35.3 -15.8,-35.3 -35.3,-35.3ZM630.5,110.4c-13.8,0 -24.9,-11.1 -24.9,-24.9s11.1,-24.9 24.9,-24.9 24.9,11.1 24.9,24.9 -11.1,24.9 -24.9,24.9Z @left</string>
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation">M577, 0.0 h 106.0 v 162 h -106.0 Z @left</string>
+    <dimen name="rounded_corner_radius">115.0px</dimen>
+    <dimen name="status_bar_height">162.0px</dimen>
+    <dimen name="status_bar_height_default">162.0px</dimen>
+    <dimen name="status_bar_height_landscape">36.0dp</dimen>
+    <dimen name="status_bar_height_portrait">162.0px</dimen>
+</resources>

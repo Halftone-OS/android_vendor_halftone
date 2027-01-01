@@ -24,7 +24,7 @@ PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS := relaxed
 PRODUCT_SDK_ADDON_SYS_IMG_SOURCE_PROP := \
     device/generic/goldfish/64bitonly/product/phone_source.prop_template
 
-PRODUCT_PACKAGES += HalftoneGlyph
+PRODUCT_PACKAGES += HalftoneEmulatorFrameworksRes HalftoneGlyph
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += packages/apps/HalftoneGlyph/sepolicy
 
 # The Wi-Fi supplicant of the Qualcomm source declares an interface of its own
