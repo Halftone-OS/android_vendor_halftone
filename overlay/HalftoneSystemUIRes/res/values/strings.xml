@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halftone OS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="select_to_rearrange_tiles">Tap to add, hold and drag to move</string>
+</resources>

@@ -2,11 +2,11 @@
 <!-- SPDX-FileCopyrightText: Halftone OS -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
-    <!-- Six small tiles fit next to each other, a pill is as wide as three -->
-    <integer name="quick_settings_infinite_grid_num_columns">6</integer>
-    <integer name="quick_settings_dual_shade_num_columns">6</integer>
-    <integer name="quick_settings_infinite_grid_tile_max_width">6</integer>
-    <integer name="quick_settings_infinite_grid_large_tile_span">3</integer>
+    <!-- Four cells in a row: a circle takes one, a pill two and a square two by two -->
+    <integer name="quick_settings_infinite_grid_num_columns">4</integer>
+    <integer name="quick_settings_dual_shade_num_columns">4</integer>
+    <integer name="quick_settings_infinite_grid_tile_max_width">4</integer>
+    <integer name="quick_settings_infinite_grid_large_tile_span">2</integer>
 
     <string name="quick_settings_tiles_default_split" translatable="false">
         wifi,bt,cell,flashlight,rotation,airplane,dnd,battery,alarm,cast,screenrecord,wallet,controls
