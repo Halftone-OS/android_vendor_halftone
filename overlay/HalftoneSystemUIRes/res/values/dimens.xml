@@ -21,6 +21,14 @@
     <dimen name="overlay_qs_layout_brightness_thumb_height">44dp</dimen>
     <dimen name="overlay_qs_layout_brightness_rounded_corner">22dp</dimen>
 
+    <!-- Shortcuts of the lock screen -->
+    <dimen name="keyguard_affordance_fixed_height">64dp</dimen>
+    <dimen name="keyguard_affordance_fixed_width">64dp</dimen>
+    <dimen name="keyguard_affordance_fixed_radius">32dp</dimen>
+    <dimen name="keyguard_affordance_fixed_padding">20dp</dimen>
+    <dimen name="keyguard_affordance_horizontal_offset">28dp</dimen>
+    <dimen name="keyguard_indication_area_padding">96dp</dimen>
+
     <!-- Notification cards -->
     <dimen name="notification_corner_radius">16dp</dimen>
 
