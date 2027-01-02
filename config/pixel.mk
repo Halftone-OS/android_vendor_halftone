@@ -7,8 +7,9 @@
 # The vendor/pixel makefiles check this.
 WITH_GMS := true
 
+# No vendor/pixel/launcher, it would replace Halftone Launcher. The apps left out of the others are in
+# overlay/HalftoneFrameworksRes/Android.bp.
 $(call inherit-product, vendor/pixel/gms/products/gms.mk)
-$(call inherit-product, vendor/pixel/launcher/products/launcher.mk)
 $(call inherit-product, vendor/pixel/themepicker/products/themepicker.mk)
 $(call inherit-product, vendor/pixel/clocks/products/clocks.mk)
 $(call inherit-product, vendor/pixel/gsans/products/gsans.mk)
