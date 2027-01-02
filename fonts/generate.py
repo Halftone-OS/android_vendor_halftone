@@ -29,12 +29,12 @@ ROLES = {
 FLEX = PIXEL / 'fonts/GoogleSansFlex-Regular.ttf'
 # upright and italic, Android slants a font without an italic by itself
 SPACE_GROTESK = (HERE / 'files/SpaceGrotesk.ttf', None)
-ONEPLUS_SANS = (HERE / 'files/OnePlusSans.ttf', None)
+SORA = (HERE / 'files/Sora.ttf', None)
 # name: (font for text, font for headers)
 FONTS = {
     'geist': ((HERE / 'files/Geist.ttf', HERE / 'files/Geist-Italic.ttf'), SPACE_GROTESK),
     'inter-tight': ((HERE / 'files/InterTight.ttf', HERE / 'files/InterTight-Italic.ttf'), SPACE_GROTESK),
-    'oneplus-sans': (ONEPLUS_SANS, ONEPLUS_SANS),
+    'oneplus-sans': ((HERE / 'files/OnePlusSans.ttf', None), SORA),
     'google-sans-flex': ((FLEX, FLEX), (FLEX, FLEX)),
 }
 # Headers in the same font as the text are thicker, to stand out as much as another font does

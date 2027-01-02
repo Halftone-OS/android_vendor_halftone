@@ -1243,28 +1243,28 @@
     </font>
   </family>
   <family customizationType="new-named-family" name="oneplus-sans-headline" fallback="google-sans">
-    <font weight="400" style="normal">OnePlusSans.ttf
-      <axis tag="wght" stylevalue="595"/>
+    <font weight="400" style="normal">Sora.ttf
+      <axis tag="wght" stylevalue="546"/>
     </font>
-    <font weight="500" style="normal">OnePlusSans.ttf
-      <axis tag="wght" stylevalue="629"/>
+    <font weight="500" style="normal">Sora.ttf
+      <axis tag="wght" stylevalue="582"/>
     </font>
-    <font weight="600" style="normal">OnePlusSans.ttf
-      <axis tag="wght" stylevalue="662"/>
+    <font weight="600" style="normal">Sora.ttf
+      <axis tag="wght" stylevalue="619"/>
     </font>
-    <font weight="700" style="normal">OnePlusSans.ttf
-      <axis tag="wght" stylevalue="696"/>
+    <font weight="700" style="normal">Sora.ttf
+      <axis tag="wght" stylevalue="655"/>
     </font>
   </family>
   <family customizationType="new-named-family" name="oneplus-sans-headline-strong" fallback="google-sans">
-    <font weight="500" style="normal">OnePlusSans.ttf
-      <axis tag="wght" stylevalue="671"/>
+    <font weight="500" style="normal">Sora.ttf
+      <axis tag="wght" stylevalue="628"/>
     </font>
-    <font weight="600" style="normal">OnePlusSans.ttf
-      <axis tag="wght" stylevalue="688"/>
+    <font weight="600" style="normal">Sora.ttf
+      <axis tag="wght" stylevalue="646"/>
     </font>
-    <font weight="800" style="normal">OnePlusSans.ttf
-      <axis tag="wght" stylevalue="700"/>
+    <font weight="800" style="normal">Sora.ttf
+      <axis tag="wght" stylevalue="682"/>
     </font>
   </family>
   <family customizationType="new-named-family" name="google-sans-flex-body" fallback="google-sans">
