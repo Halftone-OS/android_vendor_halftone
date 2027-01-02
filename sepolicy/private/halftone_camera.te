@@ -1,0 +1,5 @@
+# Name of the app that uses the camera, Nothing Camera reads it
+type halftone_camera_prop, property_type, system_property_type, system_internal_property_type;
+
+set_prop(cameraserver, halftone_camera_prop)
+get_prop(platform_app, halftone_camera_prop)
