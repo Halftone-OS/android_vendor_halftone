@@ -30,7 +30,7 @@ class DisplayFontsActivity : CollapsingToolbarBaseActivity() {
 
 class DisplayFontsFragment : PreferenceFragmentCompat() {
     /** The family is what the names of its families in fonts_customization.xml begin with. */
-    private class Font(val name: String, val overlay: String?, headline: String, body: String) {
+    private class Font(val name: String, val overlay: String, headline: String, body: String) {
         // Read from the map, because names of the default font lead to the chosen one
         val headline = Typeface.getSystemFontMap()[headline]
         val body = Typeface.getSystemFontMap()[body]
@@ -42,13 +42,13 @@ class DisplayFontsFragment : PreferenceFragmentCompat() {
         val screen = preferenceManager.createPreferenceScreen(requireContext())
         preferenceScreen = screen
         val fonts = listOf(
-            Font(getString(R.string.font_default), null, "google-sans-bold", "google-sans-text"),
-            Font("Geist", "org.halftone.font.geist", "geist"),
+            Font(getString(R.string.font_default), DEFAULT, "geist"),
+            Font("Google Sans", "org.halftone.font.original", "google-sans-bold", "google-sans-text"),
             Font("Google Sans Flex", "org.halftone.font.googlesansflex", "google-sans-flex"),
             Font("Inter Tight", "org.halftone.font.intertight", "inter-tight"),
             Font("OnePlus Sans", "org.halftone.font.oneplussans", "oneplus-sans"),
         )
-        val chosen = overlays().optString(CATEGORY).ifEmpty { null }
+        val chosen = overlays().optString(CATEGORY).ifEmpty { DEFAULT }
         val rows = mutableMapOf<Font, SelectorWithWidgetPreference>()
         section(screen, R.string.section_fonts).apply {
             fonts.forEach { font ->
@@ -87,11 +87,15 @@ class DisplayFontsFragment : PreferenceFragmentCompat() {
     } catch (e: JSONException) { JSONObject() }
 
     /** SystemUI follows this setting and turns the overlay of the font on. */
-    private fun choose(overlay: String?) {
+    private fun choose(overlay: String) {
         val next = overlays()
-        if (overlay == null) next.remove(CATEGORY) else next.put(CATEGORY, overlay)
+        next.put(CATEGORY, overlay)
         Settings.Secure.putString(requireContext().contentResolver, Settings.Secure.THEME_CUSTOMIZATION_OVERLAY_PACKAGES, next.toString())
     }
 
-    private companion object { const val CATEGORY = "android.theme.customization.font" }
+    private companion object {
+        const val CATEGORY = "android.theme.customization.font"
+        /** Also used while nothing is chosen, see config_halftoneFont. */
+        const val DEFAULT = "org.halftone.font.geist"
+    }
 }

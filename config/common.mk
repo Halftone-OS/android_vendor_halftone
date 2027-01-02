@@ -17,7 +17,8 @@ PRODUCT_PACKAGES += \
     HalftoneFontGeist \
     HalftoneFontGoogleSansFlex \
     HalftoneFontInterTight \
-    HalftoneFontOnePlusSans
+    HalftoneFontOnePlusSans \
+    HalftoneFontOriginal
 
 # System UI, Settings and Phone of the Qualcomm source do not start without these
 PRODUCT_PACKAGES += \

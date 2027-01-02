@@ -28,3 +28,10 @@ runtime_resource_overlay {
     resource_dirs: ["overlays/FontGoogleSansFlex/res"],
     product_specific: true,
 }
+
+runtime_resource_overlay {
+    name: "HalftoneFontOriginal",
+    manifest: "overlays/FontOriginal/AndroidManifest.xml",
+    resource_dirs: ["overlays/FontOriginal/res"],
+    product_specific: true,
+}

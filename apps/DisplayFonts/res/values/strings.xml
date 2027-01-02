@@ -6,7 +6,7 @@
     <string name="summary">Font for the whole system</string>
     <string name="section_fonts">Font</string>
     <string name="section_display">Display</string>
-    <string name="font_default">Default</string>
+    <string name="font_default">Geist (default)</string>
     <string name="sample">Body text looks like this, 0123456789</string>
     <string name="text_size">Display size and text</string>
     <string name="dark_theme">Dark theme</string>
