@@ -18,6 +18,9 @@
     <string-array name="quick_settings_big_tiles_default" translatable="false">
         <item>bt</item>
     </string-array>
+    <!-- Shortcuts of the lock screen are chosen in Wallpaper &amp; style -->
+    <bool name="custom_lockscreen_shortcuts_enabled">true</bool>
+    <string name="config_wallpaperPickerPackage" translatable="false">com.google.android.apps.wallpaper</string>
     <!-- No arrows next to the network type -->
     <bool name="config_showActivity">false</bool>
 </resources>
