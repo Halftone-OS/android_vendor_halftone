@@ -6,4 +6,7 @@
 <resources>
     <!-- Gesture navigation by default -->
     <integer name="config_navBarInteractionMode">2</integer>
+    <!-- The overlays of Google name its own versions of these, we ship the ones of Android -->
+    <string name="config_defaultCaptivePortalLoginPackageName" translatable="false">com.android.captiveportallogin</string>
+    <string name="config_incidentReportApproverPackage" translatable="false">com.android.permissioncontroller</string>
 </resources>
