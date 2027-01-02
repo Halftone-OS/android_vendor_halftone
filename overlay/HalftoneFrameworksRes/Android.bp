@@ -10,7 +10,6 @@ runtime_resource_overlay {
     // Apps of vendor/pixel that are not wanted
     overrides: [
         "Flipendo",
-        "GoogleTTS",
         "MagicPortraitSymLink",
         "MagicPortraitWallpapers",
         "PixelLiveWallpaperPrebuilt-26000013",
